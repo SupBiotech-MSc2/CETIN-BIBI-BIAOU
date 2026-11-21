@@ -1,0 +1,519 @@
+diff --git a/protocol.md b/protocol.md
+index 85ca2e3..cfff4e8 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -28,3 +28,4 @@ Aurelie : this is my line
+ Eda: préciser la concentration de Cas9 dans la 
+ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
++Donia : test 
+\ No newline at end of file
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+[main 1e1c071] feat: add team note from donia
+ 1 file changed, 1 insertion(+)
+# Log de Donia : commence apres le clone et le premier commit
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+# NB: the outputs above (diff, status, commit) come from my real commands, but the command lines are not written. From here on I saved each result with tee -a, and the section titles show what I was doing. Messages that git sends to stderr (push, switch, fetch) are not captured by tee, so they are missing here; the pushes are visible in the GitHub history.
+On branch feature/donia-idea
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+On branch feature/donia-idea
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+On branch feature/donia-idea
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+diff --git a/protocol.md b/protocol.md
+index cfff4e8..db9c04f 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -14,6 +14,8 @@ screening.
+ - Electroporation buffer
+ - HEK293 cells, passage < 20
+ - DNA ladder (1 kb)
++- Nucleases
++-Pure water
+ ## Steps
+ 1. Design and order sgRNA targeting exon 2 of the gene of interest.
+ 2. Complex Cas9 protein with sgRNA at a 1:1.2 molar ratio, incubate 10 min RT.
+@@ -28,4 +30,4 @@ Aurelie : this is my line
+ Eda: préciser la concentration de Cas9 dans la 
+ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
+-Donia : test 
+\ No newline at end of file
++Donia : 
+\ No newline at end of file
+[feature/donia-idea 33f35e8] feat: add nuclease-free water to reagents
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+On branch feature/donia-idea
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+diff --git a/protocol.md b/protocol.md
+index db9c04f..18c4029 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -15,7 +15,7 @@ screening.
+ - HEK293 cells, passage < 20
+ - DNA ladder (1 kb)
+ - Nucleases
+--Pure water
++- Pure water
+ ## Steps
+ 1. Design and order sgRNA targeting exon 2 of the gene of interest.
+ 2. Complex Cas9 protein with sgRNA at a 1:1.2 molar ratio, incubate 10 min RT.
+@@ -30,4 +30,4 @@ Aurelie : this is my line
+ Eda: préciser la concentration de Cas9 dans la 
+ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
+-Donia : 
+\ No newline at end of file
++Donia : J'ai ajouté dans Reagents, l'eau purifié et les nucleases.
+\ No newline at end of file
+[feature/donia-idea 046253f] feat: add nuclease-free water to reagents
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Your branch is up to date with 'origin/main'.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+1e1c071 feat: add team note from donia
+69c74e5 docs: add worklog for eda
+c09cd37 Merge branch 'feature/eda-idea'
+Already up to date.
+Merge made by the 'ort' strategy.
+ protocol.md | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+*   f37271d Merge branch 'feature/donia-idea'
+|\  
+| * 046253f feat: add nuclease-free water to reagents
+| * 33f35e8 feat: add nuclease-free water to reagents
+|/  
+* 1e1c071 feat: add team note from donia
+* 69c74e5 docs: add worklog for eda
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+*   f37271d Merge branch 'feature/donia-idea'
+|\  
+| * 046253f feat: add nuclease-free water to reagents
+| * 33f35e8 feat: add nuclease-free water to reagents
+|/  
+* 1e1c071 feat: add team note from donia
+* 69c74e5 docs: add worklog for eda
+#--- Section 4A : git restore ---
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+# NB: first attempt without any modification (nothing to restore). I redid the exercise below with a real modification.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+# What I learned: 'git restore' only affects my own working directory; it discards changes that are not saved in a commit and does not modify the history or GitHub.
+# --- Section 4b : Git reset ---
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[main 45f4c24] test: throwaway commit
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+45f4c24 test: throwaway commit
+f37271d Merge branch 'feature/donia-idea'
+046253f feat: add nuclease-free water to reagents
+Unstaged changes after reset:
+M	protocol.md
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+f37271d Merge branch 'feature/donia-idea'
+046253f feat: add nuclease-free water to reagents
+33f35e8 feat: add nuclease-free water to reagents
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+# --- Section 4c : Git revert ---
+Already up to date.
+[main 41f0cb9] Revert "feat: add nuclease-free water to reagents"
+ Date: Sat Nov 21 15:23:42 2026 +0100
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+41f0cb9 Revert "feat: add nuclease-free water to reagents"
+f37271d Merge branch 'feature/donia-idea'
+046253f feat: add nuclease-free water to reagents
+33f35e8 feat: add nuclease-free water to reagents
+1e1c071 feat: add team note from donia
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[main dbbaf54] fix: re-add Pure water and note after revert
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+commit dbbaf54b814f7d5cf4c1fefd24a3ce19096fbbe2
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 15:27:14 2026 +0100
+
+    fix: re-add Pure water and note after revert
+
+commit 41f0cb941d7c721fa3ad7736d081d77e2780523b
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 15:23:42 2026 +0100
+
+    Revert "feat: add nuclease-free water to reagents"
+    
+    This reverts commit 046253ff1ab262a0c769e0cd04b90f05de5c3ab2.
+
+commit f37271d1ff6a4073f3393c34ec5ed31e2046a545
+Merge: 1e1c071 046253f
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 14:39:21 2026 +0100
+
+    Merge branch 'feature/donia-idea'
+
+commit 046253ff1ab262a0c769e0cd04b90f05de5c3ab2
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 14:31:15 2026 +0100
+
+    feat: add nuclease-free water to reagents
+commit dbbaf54b814f7d5cf4c1fefd24a3ce19096fbbe2
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 15:27:14 2026 +0100
+
+    fix: re-add Pure water and note after revert
+
+diff --git a/protocol.md b/protocol.md
+index db9c04f..62cd633 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -15,7 +15,7 @@ screening.
+ - HEK293 cells, passage < 20
+ - DNA ladder (1 kb)
+ - Nucleases
+--Pure water
++- Pure water
+ ## Steps
+ 1. Design and order sgRNA targeting exon 2 of the gene of interest.
+ 2. Complex Cas9 protein with sgRNA at a 1:1.2 molar ratio, incubate 10 min RT.
+@@ -30,4 +30,4 @@ Aurelie : this is my line
+ Eda: préciser la concentration de Cas9 dans la 
+ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
+-Donia : 
+\ No newline at end of file
++Donia : J'ai ajouté l'eau purifié et les nucléases qui me parait peut être utile dites-moi
+\ No newline at end of file
+dbbaf54 fix: re-add Pure water and note after revert
+41f0cb9 Revert "feat: add nuclease-free water to reagents"
+f37271d Merge branch 'feature/donia-idea'
+046253f feat: add nuclease-free water to reagents
+33f35e8 feat: add nuclease-free water to reagents
+1e1c071 feat: add team note from donia
+# --- Section 5 : iddentifier un commit---
+commit dbbaf54b814f7d5cf4c1fefd24a3ce19096fbbe2
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 15:27:14 2026 +0100
+
+    fix: re-add Pure water and note after revert
+
+commit 41f0cb941d7c721fa3ad7736d081d77e2780523b
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 15:23:42 2026 +0100
+
+    Revert "feat: add nuclease-free water to reagents"
+    
+    This reverts commit 046253ff1ab262a0c769e0cd04b90f05de5c3ab2.
+
+commit f37271d1ff6a4073f3393c34ec5ed31e2046a545
+Merge: 1e1c071 046253f
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 14:39:21 2026 +0100
+
+    Merge branch 'feature/donia-idea'
+
+commit 046253ff1ab262a0c769e0cd04b90f05de5c3ab2
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 14:31:15 2026 +0100
+
+    feat: add nuclease-free water to reagents
+commit dbbaf54b814f7d5cf4c1fefd24a3ce19096fbbe2
+Author: DONIA <bibi.donyaa@gmail.com>
+Date:   Sat Nov 21 15:27:14 2026 +0100
+
+    fix: re-add Pure water and note after revert
+
+diff --git a/protocol.md b/protocol.md
+index db9c04f..62cd633 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -15,7 +15,7 @@ screening.
+ - HEK293 cells, passage < 20
+ - DNA ladder (1 kb)
+ - Nucleases
+--Pure water
++- Pure water
+ ## Steps
+ 1. Design and order sgRNA targeting exon 2 of the gene of interest.
+ 2. Complex Cas9 protein with sgRNA at a 1:1.2 molar ratio, incubate 10 min RT.
+@@ -30,4 +30,4 @@ Aurelie : this is my line
+ Eda: préciser la concentration de Cas9 dans la 
+ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
+-Donia : 
+\ No newline at end of file
++Donia : J'ai ajouté l'eau purifié et les nucléases qui me parait peut être utile dites-moi
+\ No newline at end of file
+# --- Section 7 : Rebase ---
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+Already up to date.
+[feature/donia-rebase 18c333f] feat: add of positive control sgARN to Reagents
+ 1 file changed, 1 insertion(+)
+18c333f feat: add of positive control sgARN to Reagents
+dbbaf54 fix: re-add Pure water and note after revert
+41f0cb9 Revert "feat: add nuclease-free water to reagents"
+  feature/donia-idea
+* feature/donia-rebase
+  main
+  modif-donia
+Your branch is up to date with 'origin/main'.
+[main 4a90974] docs: add a note to team notes by me
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+4a90974 docs: add a note to team notes by me
+dbbaf54 fix: re-add Pure water and note after revert
+41f0cb9 Revert "feat: add nuclease-free water to reagents"
+18c333f feat: add of positive control sgARN to Reagents
+dbbaf54 fix: re-add Pure water and note after revert
+41f0cb9 Revert "feat: add nuclease-free water to reagents"
+
+## Note for myself:
+Merge keeps the history as it happened and adds a merge commit.
+Rebase rewrites the commits, so it must only be used on local commits that were never pushed, like feature/donia-rebase.
+# --- Section 8 : Conflit (verification) ---
+Your branch is up to date with 'origin/main'.
+Already up to date.
+* d1ba22a feat: add of positive control sgARN to Reagents
+* 4a90974 docs: add a note to team notes by me
+* dbbaf54 fix: re-add Pure water and note after revert
+* 41f0cb9 Revert "feat: add nuclease-free water to reagents"
+*   f37271d Merge branch 'feature/donia-idea'
+|\  
+| * 046253f feat: add nuclease-free water to reagents
+| * 33f35e8 feat: add nuclease-free water to reagents
+|/  
+* 1e1c071 feat: add team note from donia
+| * 6a65d40 docs: ajout de ma partie
+|/  
+* 69c74e5 docs: add worklog for eda
+*   c09cd37 Merge branch 'feature/eda-idea'
+|\  
+| * 5bbd5f3 docs: clarify recovery time in step 4
+| * e979ee9 feat: add DNA ladder to reagent list
+* |   47ae390 Merge branch 'feature/status-review'
+|\ \  
+| * | c2968e8 chore: mark status as under review
+| |/  
+# --- Section 8 : Comprehension du conflit ---
+d1ba22a | DONIA |  (feature/donia-rebase) | feat: add of positive control sgARN to Reagents
+4a90974 | DONIA |  (HEAD -> main, origin/main, origin/HEAD) | docs: add a note to team notes by me
+dbbaf54 | DONIA |  | fix: re-add Pure water and note after revert
+41f0cb9 | DONIA |  | Revert "feat: add nuclease-free water to reagents"
+f37271d | DONIA |  | Merge branch 'feature/donia-idea'
+046253f | DONIA |  (origin/feature/donia-idea, feature/donia-idea) | feat: add nuclease-free water to reagents
+33f35e8 | DONIA |  | feat: add nuclease-free water to reagents
+1e1c071 | DONIA |  | feat: add team note from donia
+6a65d40 | Famille BIBI |  (origin/modif-donia, modif-donia) | docs: ajout de ma partie
+69c74e5 | Edactn |  | docs: add worklog for eda
+c09cd37 | Edactn |  | Merge branch 'feature/eda-idea'
+47ae390 | Edactn |  | Merge branch 'feature/status-review'
+c2968e8 | Edactn |  | chore: mark status as under review
+278d56a | edactn |  | chore: bump status to draft v2
+5bbd5f3 | Edactn |  (origin/feature/eda-idea) | docs: clarify recovery time in step 4
+e979ee9 | Edactn |  | feat: add DNA ladder to reagent list
+d87fc6b | Edactn |  | fix: restore teammate note removed by revert
+738229f | Edactn |  | fix: clean leftover conflict markers and restore team note
+00343fa | Edactn |  | feat: re-add team note from eda
+9e6c139 | Edactn |  | Revert "feat: add team note from eda"
+# --- comprehension du conflit ---
+# The conflict was done by Eda. I want to see that protocol.md has no conflict markers left (grep returned nothing).
+# I checked why there is another branch (modif-donia): it is my own early attempt (commit 6a65d40), which I did not use afterwards.
+DONIA
+bibi.donyaa@gmail.com
+commit 6a65d409d49c73c0d06cfb2a86332775ad4dde6b
+Author: Famille BIBI <famillebibi@macbook-pro-de-donia1.home>
+Date:   Tue Nov 17 11:51:53 2026 +0100
+
+    docs: ajout de ma partie
+
+ protocol.md | 1 +
+ 1 file changed, 1 insertion(+)
+Your branch is up to date with 'origin/main'.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-donia.txt
+	worklog-doniatxt
+
+nothing added to commit but untracked files present (use "git add" to track)
+d1ba22a | DONIA |  (feature/donia-rebase) | feat: add of positive control sgARN to Reagents
+4a90974 | DONIA |  (HEAD -> main, origin/main, origin/HEAD) | docs: add a note to team notes by me
+dbbaf54 | DONIA |  | fix: re-add Pure water and note after revert
+41f0cb9 | DONIA |  | Revert "feat: add nuclease-free water to reagents"
+f37271d | DONIA |  | Merge branch 'feature/donia-idea'
+046253f | DONIA |  (origin/feature/donia-idea, feature/donia-idea) | feat: add nuclease-free water to reagents
+33f35e8 | DONIA |  | feat: add nuclease-free water to reagents
+1e1c071 | DONIA |  | feat: add team note from donia
+6a65d40 | Famille BIBI |  (origin/modif-donia, modif-donia) | docs: ajout de ma partie
+69c74e5 | Edactn |  | docs: add worklog for eda
+c09cd37 | Edactn |  | Merge branch 'feature/eda-idea'
+47ae390 | Edactn |  | Merge branch 'feature/status-review'
+c2968e8 | Edactn |  | chore: mark status as under review
+278d56a | edactn |  | chore: bump status to draft v2
+5bbd5f3 | Edactn |  (origin/feature/eda-idea) | docs: clarify recovery time in step 4
+e979ee9 | Edactn |  | feat: add DNA ladder to reagent list
+d87fc6b | Edactn |  | fix: restore teammate note removed by revert
+738229f | Edactn |  | fix: clean leftover conflict markers and restore team note
+00343fa | Edactn |  | feat: re-add team note from eda
+9e6c139 | Edactn |  | Revert "feat: add team note from eda"
+# Note: branch modif-donia (6a65d40) was an early attempt made before I configured my git name, so its author shows as Famille BIBI. It was not merged. My merged branch is feature/donia-idea.
+
+# --- Summary (written afterwards, from the commands I ran) ---
+# Section 2/3: git add + git commit "feat: add team note from donia" (1e1c071), pushed to main.
+# Section 6: git switch -c feature/donia-idea, two commits (33f35e8, 046253f), git push origin feature/donia-idea.
+# Merge: git switch main, git pull, git merge feature/donia-idea (f37271d), git push origin main.
+# Section 4a: edited protocol.md, then git restore protocol.md.
+# Section 4b: throwaway commit (45f4c24), then git reset HEAD~1, then git restore.
+# Section 4c: git revert of 046253f (41f0cb9), then a fix commit (dbbaf54), git push origin main.
+# Section 5: git log and git show dbbaf54.
+# Section 7: git switch -c feature/donia-rebase, commit 18c333f; commit 4a90974 on main (pushed); git rebase main (18c333f became d1ba22a). feature/donia-rebase was never pushed.
+# Section 8: the conflict was done by Eda; I checked with grep that no markers are left.
