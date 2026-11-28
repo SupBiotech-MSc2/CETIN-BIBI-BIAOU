@@ -1,0 +1,142 @@
+# Session 2 log - Donia (bibidonia-ops). I started recording this log late: I had already forked, cloned and opened two PRs. The commands from before are only listed in the shell history copied below (commands without their output). The read-only commands near the top were re-run afterwards to document the state of my fork. After the cut-off marker, each command is recorded with its output. SORRYYY 
+
+# Commands re-run afterwards (read-only) to document the current state of my fork:
+origin	https://github.com/bibidonia-ops/protocol-library.git (fetch)
+origin	https://github.com/bibidonia-ops/protocol-library.git (push)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (fetch)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (push)
+  docs/add-bibidonia-ops
+* docs/gel-expected-results
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/docs/add-bibidonia-ops
+  remotes/origin/docs/gel-expected-results
+  remotes/origin/main
+  remotes/upstream/HEAD -> upstream/main
+  remotes/upstream/main
+* 5049a7a docs: fix spacing in expected results section
+* dbeb0ee docs: add expected results to gel electrophoresis protocol
+| * 07c6662 docs: add bibidonia-ops to contributors
+|/  
+*   0ae5438 Merge pull request #34 from lilassoued19-cyber/docs/add-lilassoued19-cyber
+|\  
+| * 4211dd7 docs: add lilassoued19-cyber to contributors
+* |   10c56bb Merge pull request #39 from Kamgnwo-A/docs/add-Kamgnwo-A
+|\ \  
+| * | ec5a8fa docs: add Kamgnwo-A to contributors
+* | |   1a9b14c Merge pull request #32 from auroresch09/docs/add-auroresch09
+|\ \ \  
+| * | | f7aec28 docs: add auroresch09 to contributors
+| | |/  
+| |/|   
+* | |   07eed6c Merge pull request #33 from HasAbdoul/docs/add-HasAbdoul
+|\ \ \  
+| * | | 1948683 docs: add HasAbdoul to contributors
+| |/ /  
+* | |   0321a1a Merge pull request #35 from etsekomlanfernand-stack/docs/add-etsekomlanfernand-stack
+|\ \ \  
+| * | | 093829d docs: add etsekomlanfernand-stack to contributors
+| |/ /  
+* | |   82e5222 Merge pull request #40 from Dylan430122/docs/add-Dylan430122
+|\ \ \  
+| * | | bde40bb docs: set group number to 2 for Dylan430122
+| * | | 56afb01 docs: correct group number for Dylan430122
+| * | | c6983f7 docs: add Dylan430122 to contributors
+* | | |   45a2b0f Merge pull request #43 from theobatardiere/docs/add-theobatardiere
+|\ \ \ \  
+| * | | | a27e3fa docs: add theobatardiere to contributors
+| | |_|/  
+| |/| |   
+* | | |   16390d3 Merge pull request #47 from AnnxSooxx/docs/add-AnnxSooxx
+|\ \ \ \  
+| * | | | 940e89e docs: add AnnxSooxx to contributors
+| |/ / /  
+* | | |   d127b54 Merge pull request #31 from korantinlp-byte/docs/add-korantinlp-byte
+|\ \ \ \  
+| * | | | cecf04d Delete contributors/add-korantinlp-byte.md
+| * | | |   e928145 merge: keep korantinlp-byte contributor file
+| |\ \ \ \  
+| | * | | | f3ecc2f Delete contributors/korantinlp-byte.md
+| * | | | | 186b56a docs: add korantinlp-byte to contributors
+| |/ / / /  
+| * | | | 51c076c docs: add korantinlp-byte to contributors
+| * | | | 4d3510b docs: add korantinlp-byte to contributors
+| * | | | 8f08499 docs: add korantinlp-byte to contributors
+| | |_|/  
+| |/| |   
+* | | |   4656194 Merge pull request #27 from adrnga7/docs/adrnga7
+|\ \ \ \  
+| |_|/ /  
+|/| | |   
+| * | | 8bbac2d docs: add adrnga7 to contributors
+| |/ /  
+* | |   8dfa67c Merge pull request #29 from damienp95/docs/add-damienp95
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 54dba14 docs: add damienp95 to contributors
+| |/  
+* |   a8da6ac Merge pull request #26 from VictorLitaize/docs/add-VictorLitaize
+|\ \  
+| |/  
+|/|   
+| * ab2a18d docs: fix title in contributor file
+| * eac4541 docs: add VictorLitaize to contributors
+|/  
+* 74e1ec2 docs: clarify issue #1 linking and how to resolve PR conflicts
+* d8c3ad5 Add org and author details
+* e036880 Initial commit
+ 1190  git clone https://github.com/bibidonia-ops/protocol-library.git\ncd protocol-library
+ 1191  clear
+ 1192  git remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git\ngit remote -v
+ 1193  git remote -v
+ 1194  ls -a\ncat .gitignore
+ 1195  cat .github/pull_request_template.md
+ 1196  git status\nls contributors\nls protocols
+ 1197  git fetch upstream\ngit log --oneline main..upstream/main\ncat contributors/TEMPLATE.md\ncat contributors/damienp95.md\ncat protocols/pcr.md
+ 1198  git fetch upstream\ngit log --oneline main..upstream/main\ncat contributors/TEMPLATE.md\ncat contributors/damienp95.md\ncat protocols/gel-electrophoresis.md
+ 1199  git status\ngit switch -c docs/add-bibidonia-ops
+ 1200  git branch
+ 1201  git status\ngit switch -c docs/add-bibidonia-ops
+ 1202  clear
+ 1203  cp contributors/TEMPLATE.md contributors/bibidonia-ops.md
+ 1204  git status\ngit switch -c docs/add-bibidonia-ops
+ 1205  pwd
+ 1206  git branch
+ 1207  cp contributors/TEMPLATE.md contributors/bibidonia-ops.md
+ 1208  git status\ngit switch -c docs/add-bibidonia-ops
+ 1209  clear
+ 1210  git status\ngit branch -a\ngit fetch upstream\ngit log --oneline main..upstream/main\nls contributors | grep bibidonia
+ 1211  cd ..\npwd\ncat contributors/bibidonia-ops.md
+ 1212  clear
+ 1213  cd ..\npwd\ncat contributors/bibidonia-ops.md
+ 1214  cd..
+ 1215  clear
+ 1216  cd ..\npwd\ncat contributors/bibidonia-ops.md
+ 1217  cd DONIA
+ 1218  pwd
+ 1219  cat contributors/bibidonia-ops.md
+ 1220  cd protocol-library\npwd
+ 1221  git status\ncat contributors/bibidonia-ops.md
+ 1222  clear
+ 1223  # bibidonia-ops\n\n- **Name:** Donia BIBI\n- **GitHub:** @bibidonia-ops\n- **Group:** CETIN-BIBI-BIAOU\n- **Favourite technique:** Chromatography, because it feels simple and reliable
+ 1224  clear
+ 1225  cat contributors/bibidonia-ops.md
+ 1226  cat contributors/bibidonia-ops.md
+ 1227  git add contributors/bibidonia-ops.md\ngit status\ngit diff --staged
+ 1228  git commit -m "docs: add bibidonia-ops to contributors"\ngit push origin docs/add-bibidonia-ops
+ 1229  git fetch upstream\ngit switch -c docs/gel-expected-results --no-track upstream/main\ngit status
+ 1230  git status
+ 1231  git status\ngit diff\ngit add protocols/gel-electrophoresis.md\ngit commit -m "docs: add expected results to gel electrophoresis protocol"\ngit push origin docs/gel-expected-results
+ 1232  git status\ngit diff\ngit add protocols/gel-electrophoresis.md\ngit commit -m "docs: fix spacing in expected results section"\ngit push origin docs/gel-expected-results
+ 1233  git switch docs/gel-expected-results\ngit fetch upstream\ngit merge upstream/main
+ 1234  echo "# Session 2 log - Donia (bibidonia-ops). Started after my fork, clone and two PRs were already made: earlier commands are only in the history below." >> ../worklog-donia-s2.txt
+ 1235  git fetch upstream 2>&1 | tee -a ../worklog-donia-s2.txt
+ 1236  history 1 | grep -n "git clone https://github.com/bibidonia-ops"
+ 1237  ls ..\ncat ../worklog-donia-s2.txt
+ 1238  history 1190 > ../history-s2-backup.txt
+ 1239  cat ../history-s2-backup.txt
+ 1240  echo "" >> ../worklog-donia-s2.txt\necho "# Commands re-run afterwards (read-only) to document the current state of my fork:" >> ../worklog-donia-s2.txt\ngit remote -v 2>&1 | tee -a ../worklog-donia-s2.txt\ngit branch -a 2>&1 | tee -a ../worklog-donia-s2.txt\ngit log --oneline --graph --all 2>&1 | tee -a ../worklog-donia-s2.txt
+ 1241  cat ../worklog-donia-s2.txt
+ 1242  grep -n "ghp_" ../worklog-donia-s2.txt
+# --- history above stops here (cut-off marker) ---
