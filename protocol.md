@@ -26,7 +26,7 @@ screening.
 ## Team Notes
 
 <!-- add your own line below, one per teammate -->
-Aurelie : étape 5, il manque l'extraction de l'ADN génomique et la PCR des amplicons avant le séquençage, et un contrôle négatif pour comparer l'édition.
+Aurelie : this is my line 
 Eda: préciser la concentration de Cas9 dans la 
 liste des réactifs.
 Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
