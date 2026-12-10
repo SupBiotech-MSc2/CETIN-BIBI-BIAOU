@@ -1,0 +1,509 @@
+945175e chore: add session 2 work log
+0fc6b60 docs: add worklog for donia
+4a90974 docs: add a note to team notes by me
+dbbaf54 fix: re-add Pure water and note after revert
+41f0cb9 Revert "feat: add nuclease-free water to reagents"
+origin	https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git (fetch)
+origin	https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git (push)
+# Note: commit 4e52aaa "Update protocol.md" was made earlier from the
+GitHub website, before this exercise.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-aurelie.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-aurelie.txt
+
+[main 2be6bc9] feat: add team note from aurelie
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+commit 2be6bc95d79c5e0a44681b01a35069df1c99e0df
+Author: Aurélie Biaou <aurelie.biaou.ab@gmail.com>
+Date:   Thu Dec 10 21:49:34 2026 +0100
+
+    feat: add team note from aurelie
+
+diff --git a/protocol.md b/protocol.md
+index 7aa4cce..be9fc0b 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -26,9 +26,9 @@ screening.
+ ## Team Notes
+ 
+ <!-- add your own line below, one per teammate -->
+-Aurelie : this is my line 
++Aurelie : étape 5, il manque l'extraction de l'ADN génomique et la PCR des amplicons avant le séquençage, et un contrôle négatif pour comparer l'édition.
+ Eda: préciser la concentration de Cas9 dans la 
+ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
+ Donia : J'ai ajouté l'eau purifié et les nucléases qui me parait peut être utile dites-moi
+-Donia: a relire avant de valider
+\ No newline at end of file
++Donia: a relire avant de valider
+Already up to date.
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-
+	worklog-aurelie.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git diff
+diff --git a/protocol.md b/protocol.md
+index be9fc0b..b6817e2 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -32,3 +32,4 @@ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
+ Donia : J'ai ajouté l'eau purifié et les nucléases qui me parait peut être utile dites-moi
+ Donia: a relire avant de valider
++**status:** BROKEN
+$ git restore protocol.md
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-
+	worklog-aurelie.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+$ git add protocol.md
+$ git commit -m test: throwaway commit
+[main b7769e5] test: throwaway commit
+ 1 file changed, 1 insertion(+)
+$ git log --oneline -3
+b7769e5 test: throwaway commit
+2be6bc9 feat: add team note from aurelie
+945175e chore: add session 2 work log
+$ git reset HEAD~1
+Unstaged changes after reset:
+M	protocol.md
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-
+	worklog-aurelie.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git restore protocol.md
+$ git log --oneline -3
+2be6bc9 feat: add team note from aurelie
+945175e chore: add session 2 work log
+0fc6b60 docs: add worklog for donia
+$ git pull origin main
+From https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+$ git log --oneline -5
+2be6bc9 feat: add team note from aurelie
+945175e chore: add session 2 work log
+0fc6b60 docs: add worklog for donia
+4a90974 docs: add a note to team notes by me
+dbbaf54 fix: re-add Pure water and note after revert
+$ git
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+$ git
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+$ git revert --no-edit 2be6bc9
+[main e46cc9f] Revert "feat: add team note from aurelie"
+ Date: Thu Dec 10 22:53:21 2026 +0100
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+$ git push origin main
+To https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git
+   2be6bc9..e46cc9f  main -> main
+$ git log --oneline -4
+e46cc9f Revert "feat: add team note from aurelie"
+2be6bc9 feat: add team note from aurelie
+945175e chore: add session 2 work log
+0fc6b60 docs: add worklog for donia
+$ git add protocol.md
+$ git commit -m feat: re-add team note from aurelie
+[main 7409546] feat: re-add team note from aurelie
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+$ git push origin main
+To https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git
+   e46cc9f..7409546  main -> main
+$ git log --oneline -4
+7409546 feat: re-add team note from aurelie
+e46cc9f Revert "feat: add team note from aurelie"
+2be6bc9 feat: add team note from aurelie
+945175e chore: add session 2 work log
+$ git log -3
+commit 7409546a776f31d2a19bae71ace27ca755849e21
+Author: Aurélie Biaou <aurelie.biaou.ab@gmail.com>
+Date:   Thu Dec 10 22:55:17 2026 +0100
+
+    feat: re-add team note from aurelie
+
+commit e46cc9f8dee1e03472b4cd8756e3bb97c8bf864c
+Author: Aurélie Biaou <aurelie.biaou.ab@gmail.com>
+Date:   Thu Dec 10 22:53:21 2026 +0100
+
+    Revert "feat: add team note from aurelie"
+    
+    This reverts commit 2be6bc95d79c5e0a44681b01a35069df1c99e0df.
+
+commit 2be6bc95d79c5e0a44681b01a35069df1c99e0df
+Author: Aurélie Biaou <aurelie.biaou.ab@gmail.com>
+Date:   Thu Dec 10 21:49:34 2026 +0100
+
+    feat: add team note from aurelie
+$ git log --oneline -8
+7409546 feat: re-add team note from aurelie
+e46cc9f Revert "feat: add team note from aurelie"
+2be6bc9 feat: add team note from aurelie
+945175e chore: add session 2 work log
+0fc6b60 docs: add worklog for donia
+4a90974 docs: add a note to team notes by me
+dbbaf54 fix: re-add Pure water and note after revert
+41f0cb9 Revert "feat: add nuclease-free water to reagents"
+$ git show e46cc9f
+commit e46cc9f8dee1e03472b4cd8756e3bb97c8bf864c
+Author: Aurélie Biaou <aurelie.biaou.ab@gmail.com>
+Date:   Thu Dec 10 22:53:21 2026 +0100
+
+    Revert "feat: add team note from aurelie"
+    
+    This reverts commit 2be6bc95d79c5e0a44681b01a35069df1c99e0df.
+
+diff --git a/protocol.md b/protocol.md
+index be9fc0b..7aa4cce 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -26,9 +26,9 @@ screening.
+ ## Team Notes
+ 
+ <!-- add your own line below, one per teammate -->
+-Aurelie : étape 5, il manque l'extraction de l'ADN génomique et la PCR des amplicons avant le séquençage, et un contrôle négatif pour comparer l'édition.
++Aurelie : this is my line 
+ Eda: préciser la concentration de Cas9 dans la 
+ liste des réactifs.
+ Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
+ Donia : J'ai ajouté l'eau purifié et les nucléases qui me parait peut être utile dites-moi
+-Donia: a relire avant de valider
++Donia: a relire avant de valider
+\ No newline at end of file
+$ git switch main
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+$ git pull origin main
+From https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+$ git checkout -b feature/aurelie-idea
+Switched to a new branch 'feature/aurelie-idea'
+$ git branch
+* feature/aurelie-idea
+  main
+$ git diff
+diff --git a/protocol.md b/protocol.md
+index be9fc0b..1e1c1d1 100644
+--- a/protocol.md
++++ b/protocol.md
+@@ -21,7 +21,7 @@ screening.
+ 2. Complex Cas9 protein with sgRNA at a 1:1.2 molar ratio, incubate 10 min RT.
+ 3. Electroporate RNP complex into 2x10^5 cells per reaction.
+ 4. Recover cells in antibiotic-free media for 72h.
+-5. Validate editing efficiency by amplicon sequencing.
++5. Validate editing efficiency by amplicon sequencing , then confirm preotein loss by western blot
+ 
+ ## Team Notes
+ 
+$ git add protocol.md
+$ git commit -m feat: add western blot check to step 5
+[feature/aurelie-idea db3f773] feat: add western blot check to step 5
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git push origin feature/aurelie-idea
+remote: 
+remote: Create a pull request for 'feature/aurelie-idea' on GitHub by visiting:        
+remote:      https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU/pull/new/feature/aurelie-idea        
+remote: 
+To https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git
+ * [new branch]      feature/aurelie-idea -> feature/aurelie-idea
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-
+	worklog-aurelie.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+$ git switch feature/aurelie-idea
+Switched to branch 'feature/aurelie-idea'
+$ git add protocol.md
+$ git commit -m docs: add antibody to reagent list
+[feature/aurelie-idea 5083cb9] docs: add antibody to reagent list
+ 1 file changed, 1 insertion(+)
+$ git log --oneline -3 main
+7409546 feat: re-add team note from aurelie
+e46cc9f Revert "feat: add team note from aurelie"
+2be6bc9 feat: add team note from aurelie
+$ git log --oneline -3
+5083cb9 docs: add antibody to reagent list
+db3f773 feat: add western blot check to step 5
+7409546 feat: re-add team note from aurelie
+$ git rebase main
+Current branch feature/aurelie-idea is up to date.
+$ git log --oneline --graph -5
+* 5083cb9 docs: add antibody to reagent list
+* db3f773 feat: add western blot check to step 5
+* 7409546 feat: re-add team note from aurelie
+* e46cc9f Revert "feat: add team note from aurelie"
+* 2be6bc9 feat: add team note from aurelie
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+$ git pull origin main
+From https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+$ git merge --no-ff --no-edit feature/aurelie-idea
+Merge made by the 'ort' strategy.
+ protocol.md | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+$ git push origin main
+To https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git
+   7409546..fdb3422  main -> main
+$ git push origin feature/aurelie-idea
+To https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git
+   db3f773..5083cb9  feature/aurelie-idea -> feature/aurelie-idea
+$ git log --oneline --graph -6
+*   fdb3422 Merge branch 'feature/aurelie-idea'
+|\  
+| * 5083cb9 docs: add antibody to reagent list
+| * db3f773 feat: add western blot check to step 5
+|/  
+* 7409546 feat: re-add team note from aurelie
+* e46cc9f Revert "feat: add team note from aurelie"
+* 2be6bc9 feat: add team note from aurelie
+$ git checkout -b feature/aurelie-note-short
+Switched to a new branch 'feature/aurelie-note-short'
+$ git add protocol.md
+$ git commit -m docs: shorten team note from aurelie
+[feature/aurelie-note-short 1eecd9a] docs: shorten team note from aurelie
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+$ git checkout -b feature/aurelie-note-detail
+Switched to a new branch 'feature/aurelie-note-detail'
+$ git add protocol.md
+$ git commit -m docs: detail team note from aurelie
+[feature/aurelie-note-detail 6ab69aa] docs: detail team note from aurelie
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+$ git merge feature/aurelie-note-short
+Updating fdb3422..1eecd9a
+Fast-forward
+ protocol.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git merge feature/aurelie-note-detail
+Auto-merging protocol.md
+CONFLICT (content): Merge conflict in protocol.md
+Automatic merge failed; fix conflicts and then commit the result.
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   protocol.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-
+	worklog-aurelie.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git add protocol.md
+$ git commit --no-edit
+[main bd6bee9] Merge branch 'feature/aurelie-note-detail'
+$ git push origin main
+To https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU.git
+   fdb3422..bd6bee9  main -> main
+$ git log --oneline --graph -8
+*   bd6bee9 Merge branch 'feature/aurelie-note-detail'
+|\  
+| * 6ab69aa docs: detail team note from aurelie
+* | 1eecd9a docs: shorten team note from aurelie
+|/  
+*   fdb3422 Merge branch 'feature/aurelie-idea'
+|\  
+| * 5083cb9 docs: add antibody to reagent list
+| * db3f773 feat: add western blot check to step 5
+|/  
+* 7409546 feat: re-add team note from aurelie
+* e46cc9f Revert "feat: add team note from aurelie"
+$ git pull origin main
+From https://github.com/SupBiotech-MSc2/CETIN-BIBI-BIAOU
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+$ git log --oneline --graph --all -15
+*   bd6bee9 Merge branch 'feature/aurelie-note-detail'
+|\  
+| * 6ab69aa docs: detail team note from aurelie
+* | 1eecd9a docs: shorten team note from aurelie
+|/  
+*   fdb3422 Merge branch 'feature/aurelie-idea'
+|\  
+| * 5083cb9 docs: add antibody to reagent list
+| * db3f773 feat: add western blot check to step 5
+|/  
+* 7409546 feat: re-add team note from aurelie
+* e46cc9f Revert "feat: add team note from aurelie"
+* 2be6bc9 feat: add team note from aurelie
+* 945175e chore: add session 2 work log
+* 0fc6b60 docs: add worklog for donia
+* 4a90974 docs: add a note to team notes by me
+* dbbaf54 fix: re-add Pure water and note after revert
+* 41f0cb9 Revert "feat: add nuclease-free water to reagents"
+*   f37271d Merge branch 'feature/donia-idea'
+|\  
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	worklog-
+	worklog-aurelie.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
