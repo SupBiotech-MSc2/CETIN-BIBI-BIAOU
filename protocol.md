@@ -16,6 +16,7 @@ screening.
 - DNA ladder (1 kb)
 - Nucleases
 - Pure water
+-Primary antibody against the target protein (western blot)
 ## Steps
 1. Design and order sgRNA targeting exon 2 of the gene of interest.
 2. Complex Cas9 protein with sgRNA at a 1:1.2 molar ratio, incubate 10 min RT.
