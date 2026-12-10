@@ -507,3 +507,82 @@ Untracked files:
 	worklog-aurelie.txt
 
 nothing added to commit but untracked files present (use "git add" to track)
+$ git log --oneline --graph --all -15
+* cf582d1 docs: add worklog for aurelie
+*   bd6bee9 Merge branch 'feature/aurelie-note-detail'
+|\  
+| * 6ab69aa docs: detail team note from aurelie
+* | 1eecd9a docs: shorten team note from aurelie
+|/  
+*   fdb3422 Merge branch 'feature/aurelie-idea'
+|\  
+| * 5083cb9 docs: add antibody to reagent list
+| * db3f773 feat: add western blot check to step 5
+|/  
+* 7409546 feat: re-add team note from aurelie
+* e46cc9f Revert "feat: add team note from aurelie"
+* 2be6bc9 feat: add team note from aurelie
+* 945175e chore: add session 2 work log
+* 0fc6b60 docs: add worklog for donia
+* 4a90974 docs: add a note to team notes by me
+* dbbaf54 fix: re-add Pure water and note after revert
+* 41f0cb9 Revert "feat: add nuclease-free water to reagents"
+$ git branch
+  feature/aurelie-idea
+  feature/aurelie-note-detail
+  feature/aurelie-note-short
+* main
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   worklog-aurelie.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git branch
+  feature/aurelie-idea
+  feature/aurelie-note-detail
+  feature/aurelie-note-short
+* main
+$ git log --oneline -1 feature/aurelie-note-short
+1eecd9a docs: shorten team note from aurelie
+$ git log --oneline -1 feature/aurelie-note-detail
+6ab69aa docs: detail team note from aurelie
+$ git switch main
+Already on 'main'
+M	worklog-aurelie.txt
+Your branch is up to date with 'origin/main'.
+$ git merge feature/aurelie-note-short
+Already up to date.
+$ git merge feature/aurelie-note-detail
+Already up to date.
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   worklog-aurelie.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ git log --oneline --graph --all -12
+* cf582d1 docs: add worklog for aurelie
+*   bd6bee9 Merge branch 'feature/aurelie-note-detail'
+|\  
+| * 6ab69aa docs: detail team note from aurelie
+* | 1eecd9a docs: shorten team note from aurelie
+|/  
+*   fdb3422 Merge branch 'feature/aurelie-idea'
+|\  
+| * 5083cb9 docs: add antibody to reagent list
+| * db3f773 feat: add western blot check to step 5
+|/  
+* 7409546 feat: re-add team note from aurelie
+* e46cc9f Revert "feat: add team note from aurelie"
+* 2be6bc9 feat: add team note from aurelie
+* 945175e chore: add session 2 work log
+* 0fc6b60 docs: add worklog for donia
