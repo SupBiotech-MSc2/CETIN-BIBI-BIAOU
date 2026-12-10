@@ -27,7 +27,7 @@ screening.
 ## Team Notes
 
 <!-- add your own line below, one per teammate -->
-Aurélie : add a non-targeting sgRNA control in step 3.
+Aurélie : add a non-targeting sgRNA control in step 3, electroporated like the other samples.
 Eda: préciser la concentration de Cas9 dans la 
 liste des réactifs.
 Eda: j'allongerais la récupération de l'étape 4 à 72h avant le séquençage.
